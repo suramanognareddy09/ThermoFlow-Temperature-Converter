@@ -23,7 +23,7 @@ A modern, responsive temperature converter built using HTML, CSS, and JavaScript
 - Browser Local Storage
 
 ## How to Run
-1. Download or clone this repository.
+1. Clone this repository.
 2. Open the project folder in VS Code.
 3. Run `index.html` using Live Server.
 
