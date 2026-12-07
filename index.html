@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern temperature converter for Celsius and Fahrenheit.">
+    <title>ThermoFlow | Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-effects">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+    </div>
+
+    <!-- Main Application -->
+    <main class="app-container">
+
+        <!-- Navigation -->
+        <header class="navbar">
+            <div class="brand">
+                <div class="brand-icon">🌡️</div>
+                <span>Thermo<span class="brand-highlight">Flow</span></span>
+            </div>
+
+            <div class="nav-tag">
+                <span class="status-dot"></span>
+                Temperature Studio
+            </div>
+        </header>
+
+        <!-- Heading -->
+        <section class="hero">
+            <p class="eyebrow">SMART TEMPERATURE CONVERSION</p>
+
+            <h1>
+                Temperature,
+                <span>simplified.</span>
+            </h1>
+
+            <p class="hero-description">
+                Convert temperatures instantly with precision,
+                simplicity and style.
+            </p>
+        </section>
+
+        <!-- Converter Card -->
+        <section class="converter-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Temperature Converter</h2>
+                    <p>Choose your units and enter a temperature.</p>
+                </div>
+
+                <div class="live-badge">
+                    <span></span> LIVE
+                </div>
+            </div>
+
+            <!-- Input Section -->
+            <div class="conversion-area">
+
+                <div class="temperature-box">
+                    <label for="temperature">FROM</label>
+
+                    <div class="input-wrapper">
+                        <input
+                            type="number"
+                            id="temperature"
+                            placeholder="25"
+                            step="any"
+                        >
+
+                        <select id="fromUnit">
+                            <option value="C">°C</option>
+                            <option value="F">°F</option>
+                        </select>
+                    </div>
+
+                    <p class="unit-description" id="fromDescription">
+                        Celsius
+                    </p>
+                </div>
+
+                <!-- Swap Button -->
+                <button class="swap-button" id="swapButton" title="Swap units">
+                    ⇄
+                </button>
+
+                <div class="temperature-box">
+                    <label for="result">TO</label>
+
+                    <div class="input-wrapper result-wrapper">
+                        <input
+                            type="text"
+                            id="result"
+                            placeholder="77"
+                            readonly
+                        >
+
+                        <select id="toUnit">
+                            <option value="F">°F</option>
+                            <option value="C">°C</option>
+                        </select>
+                    </div>
+
+                    <p class="unit-description" id="toDescription">
+                        Fahrenheit
+                    </p>
+                </div>
+
+            </div>
+
+           <!-- ACTION BUTTONS -->
+<div class="action-buttons">
+
+    <button class="convert-button" id="convertButton">
+        Convert Temperature
+        <span>→</span>
+    </button>
+
+    <button class="secondary-button" id="resetButton">
+        ↻ Reset
+    </button>
+
+</div>
+            <!-- Result Display -->
+            <div class="result-panel" id="resultPanel">
+                <div class="result-icon">✨</div>
+
+                <div class="result-content">
+                    <p>CONVERSION RESULT</p>
+                    <h2 id="resultText">Waiting for input...</h2>
+                    <span id="resultMessage">
+                        Your converted temperature will appear here.
+                    </span>
+                </div>
+                <button class="copy-button" id="copyButton">
+                         Copy
+                 </button>
+            </div>
+
+            <!-- Thermometer Visual -->
+            <div class="temperature-visual">
+                <div class="visual-header">
+                    <span>Temperature Indicator</span>
+                    <span id="temperatureStatus">--</span>
+                </div>
+
+                <div class="thermometer-track">
+                    <div class="thermometer-fill" id="thermometerFill"></div>
+                </div>
+
+                <div class="scale-labels">
+                    <span>Cold</span>
+                    <span>Moderate</span>
+                    <span>Hot</span>
+                </div>
+            </div>
+
+        </section>
+
+        
+        <section class="history-card">
+
+            <div class="history-heading">
+                <div>
+                    <h2>Recent Conversions</h2>
+                    <p>Your conversion activity will appear here.</p>
+                </div>
+
+                <button id="clearHistory">Clear All</button>
+            </div>
+
+            <div id="historyList" class="history-list">
+              <div class="empty-history">
+                <span>🕒</span>
+                <p>No conversions yet. Try your first conversion!</p>
+               </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with ❤️ | ThermoFlow © 2026</p>
+            <p>Accurate. Simple. Beautiful.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
